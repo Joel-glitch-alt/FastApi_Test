@@ -1,4 +1,4 @@
-🚀 Installation & Setup
+ Installation & Setup
 Option 1: Local Setup
 
 Clone the repository
